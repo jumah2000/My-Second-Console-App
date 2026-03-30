@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("secondConsoleApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a1b7c760ad97fcb73114c80d6209494180bb38a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+869cd9f64dfc25f020bff16a8190b4f0f7d26994")]
 [assembly: System.Reflection.AssemblyProductAttribute("secondConsoleApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("secondConsoleApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
